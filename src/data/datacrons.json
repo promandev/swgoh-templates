@@ -1375,6 +1375,295 @@
     ]
   },
   {
+    "id": "38",
+    "name": "Order and Obsession",
+    "expiresAt": 1805353200000,
+    "abilities": [
+      {
+        "level": 3,
+        "focus": "Dark Side",
+        "text": "Whenever Dark Side allies start their turn, for each enemy with fewer than 4 debuffs, that ally gains 30% Potency until the end of the turn."
+      },
+      {
+        "level": 3,
+        "focus": "Light Side",
+        "text": "Whenever Light Side allies gain a buff, they recover 2% Health and Protection."
+      },
+      {
+        "level": 6,
+        "focus": "Galacticrepublic",
+        "text": "Whenever a Galactic Republic ally is critically hit, they recover 12% Health."
+      },
+      {
+        "level": 6,
+        "focus": "Sith",
+        "text": "Whenever an enemy is inflicted with Fear, Pain, or Shock, Sith allies gain 5% Offense until the end of battle."
+      },
+      {
+        "level": 9,
+        "focus": "Darth Malgus",
+        "text": "Whenever an enemy attacks out of turn, inflict Doubt on them for 1 turn, which can't be resisted. If they already have Doubt, inflict Fear for 1 turn instead, which can't be resisted (once per enemy turn)."
+      },
+      {
+        "level": 9,
+        "focus": "Darth Talon",
+        "text": "While Darth Talon has Stealth, she deals 50% more damage. Whenever Darth Talon defeats an enemy, she gains Stealth for 1 turn."
+      },
+      {
+        "level": 9,
+        "focus": "Darth Traya",
+        "text": "Whenever Darthtraya inflicts a debuff, they recover 25% of their Max Health and Max Protection (limit once per turn)."
+      },
+      {
+        "level": 9,
+        "focus": "Emperor Palpatine",
+        "text": "Whenever an enemy is Stunned, Emperorpalpatine takes a bonus turn."
+      },
+      {
+        "level": 9,
+        "focus": "General Skywalker",
+        "text": "While General Skywalker is in Cover, 501st allies deal 50% more damage and have +50% Critical Chance and Counter Chance. Whenever an enemy damages a 501st ally, that enemy is inflicted with Speed down for 2 turns. Whenever General Skywalker leaves Cover, dispel all debuffs on 501st allies, and all 501st allies recover 10% Health and Protection."
+      },
+      {
+        "level": 9,
+        "focus": "Hunter",
+        "text": "Whenever a Bad Batch ally has Stealth, they deal 25% more damage. Whenever Hunter inflicts Expose on an enemy, Bad Batch allies gain 10% Turn Meter (limit once per turn)."
+      },
+      {
+        "level": 9,
+        "focus": "Kelleran Beq",
+        "text": "Whenever Kelleranbeq attacks out of turn, they recover 20% Health and Protection."
+      },
+      {
+        "level": 9,
+        "focus": "Padmé Amidala",
+        "text": "Whenever Padmé Amidala uses an ability, Galactic Republic allies gain an additional Protection Up (10%, stacking) and Speed Up for 1 turn."
+      },
+      {
+        "level": 9,
+        "focus": "R2-D2",
+        "text": "Whenever an enemy dispels Burning, that enemy is Stunned for 1 turn at the end of that turn, which cannot be resisted. Whenever an enemy dispels Stealth from R2-D2 or an ally (excluding Galactic Legends), inflict Healing Immunity on that enemy for 2 turns, grant Stealth to a random ally for 2 turns, and grant Damage Immunity to allies for 1 turn (excluding Galactic Legends)."
+      },
+      {
+        "level": 9,
+        "focus": "Savage Opress",
+        "text": "Savage Opress is immune to Buff Immunity. Whenever he receives damage, he gains 5% Offense (stacking, max 100%) until the end of the encounter. Whenever he defeats an enemy, he recovers 25% Health and Protection. Whenever he uses Overpower, he gains 50% Defense Penetration (stacking) until the end of the encounter."
+      }
+    ],
+    "statPool": [
+      {
+        "level": 1,
+        "stat": "Accuracy",
+        "value": "15–35%"
+      },
+      {
+        "level": 1,
+        "stat": "Armor Penetration",
+        "value": "25–50"
+      },
+      {
+        "level": 1,
+        "stat": "Critical Damage",
+        "value": "10–25%"
+      },
+      {
+        "level": 1,
+        "stat": "Health",
+        "value": "5–10"
+      },
+      {
+        "level": 1,
+        "stat": "Offense",
+        "value": "1–5"
+      },
+      {
+        "level": 1,
+        "stat": "Protection",
+        "value": "5–10"
+      },
+      {
+        "level": 1,
+        "stat": "Tenacity",
+        "value": "10–25%"
+      },
+      {
+        "level": 2,
+        "stat": "Accuracy",
+        "value": "15–35%"
+      },
+      {
+        "level": 2,
+        "stat": "Armor Penetration",
+        "value": "25–50"
+      },
+      {
+        "level": 2,
+        "stat": "Critical Damage",
+        "value": "10–25%"
+      },
+      {
+        "level": 2,
+        "stat": "Health",
+        "value": "5–10"
+      },
+      {
+        "level": 2,
+        "stat": "Offense",
+        "value": "1–5"
+      },
+      {
+        "level": 2,
+        "stat": "Protection",
+        "value": "5–10"
+      },
+      {
+        "level": 2,
+        "stat": "Tenacity",
+        "value": "10–25%"
+      },
+      {
+        "level": 4,
+        "stat": "Accuracy",
+        "value": "35–50%"
+      },
+      {
+        "level": 4,
+        "stat": "Armor Penetration",
+        "value": "50–75"
+      },
+      {
+        "level": 4,
+        "stat": "Critical Damage",
+        "value": "25–35%"
+      },
+      {
+        "level": 4,
+        "stat": "Health",
+        "value": "10–20"
+      },
+      {
+        "level": 4,
+        "stat": "Offense",
+        "value": "5–10"
+      },
+      {
+        "level": 4,
+        "stat": "Protection",
+        "value": "10–20"
+      },
+      {
+        "level": 4,
+        "stat": "Tenacity",
+        "value": "25–35%"
+      },
+      {
+        "level": 5,
+        "stat": "Accuracy",
+        "value": "35–50%"
+      },
+      {
+        "level": 5,
+        "stat": "Armor Penetration",
+        "value": "50–75"
+      },
+      {
+        "level": 5,
+        "stat": "Critical Damage",
+        "value": "25–35%"
+      },
+      {
+        "level": 5,
+        "stat": "Health",
+        "value": "10–20"
+      },
+      {
+        "level": 5,
+        "stat": "Offense",
+        "value": "5–10"
+      },
+      {
+        "level": 5,
+        "stat": "Protection",
+        "value": "10–20"
+      },
+      {
+        "level": 5,
+        "stat": "Tenacity",
+        "value": "25–35%"
+      },
+      {
+        "level": 7,
+        "stat": "Accuracy",
+        "value": "50–75%"
+      },
+      {
+        "level": 7,
+        "stat": "Armor Penetration",
+        "value": "75–100"
+      },
+      {
+        "level": 7,
+        "stat": "Critical Damage",
+        "value": "35–45%"
+      },
+      {
+        "level": 7,
+        "stat": "Health",
+        "value": "20–30"
+      },
+      {
+        "level": 7,
+        "stat": "Offense",
+        "value": "10–20"
+      },
+      {
+        "level": 7,
+        "stat": "Protection",
+        "value": "20–30"
+      },
+      {
+        "level": 7,
+        "stat": "Tenacity",
+        "value": "35–45%"
+      },
+      {
+        "level": 8,
+        "stat": "Accuracy",
+        "value": "50–75%"
+      },
+      {
+        "level": 8,
+        "stat": "Armor Penetration",
+        "value": "75–100"
+      },
+      {
+        "level": 8,
+        "stat": "Critical Damage",
+        "value": "35–45%"
+      },
+      {
+        "level": 8,
+        "stat": "Health",
+        "value": "20–30"
+      },
+      {
+        "level": 8,
+        "stat": "Offense",
+        "value": "10–20"
+      },
+      {
+        "level": 8,
+        "stat": "Protection",
+        "value": "20–30"
+      },
+      {
+        "level": 8,
+        "stat": "Tenacity",
+        "value": "35–45%"
+      }
+    ]
+  },
+  {
     "id": "30",
     "name": "Peace & Power",
     "expiresAt": 1785999600000,
@@ -1650,300 +1939,6 @@
         "level": 8,
         "stat": "Tenacity",
         "value": "35–45%"
-      }
-    ]
-  },
-  {
-    "id": "28",
-    "name": "Power for Hire",
-    "expiresAt": 1781074800000,
-    "abilities": [
-      {
-        "level": 3,
-        "focus": "Dark Side",
-        "text": "Dark Side allies recover 2% Health whenever they critically hit an enemy."
-      },
-      {
-        "level": 3,
-        "focus": "Light Side",
-        "text": "Whenever Light Side allies grant a buff to another ally, that other ally recovers 3% Health and Protection."
-      },
-      {
-        "level": 6,
-        "focus": "Mercenary",
-        "text": "Whenever Mercenary allies damage all enemies with an ability, they grant Tenacity Up for 2 turns to all allies."
-      },
-      {
-        "level": 6,
-        "focus": "Scoundrels",
-        "text": "Whenever Scoundrel allies Stun an enemy, they gain Speed Up and Offense Up for 2 turns and inflict Expose for 2 turns at the end of that turn, which can't be evaded."
-      },
-      {
-        "level": 9,
-        "focus": "Bossk",
-        "text": "Whenever an enemy is Stunned, Bossk takes a bonus turn."
-      },
-      {
-        "level": 9,
-        "focus": "Dash Rendar",
-        "text": "Whenever Dashrendar critically hits an enemy, Dashrendar gains 10% Critical Damage, Defense Penetration, and Offense (stacking, max 200%) until the end of battle."
-      },
-      {
-        "level": 9,
-        "focus": "Embo",
-        "text": "At the start of Battle, 90% of Embo's Health is converted to Protection. If Embo has Protection at the start of a turn, he can't be defeated that turn."
-      },
-      {
-        "level": 9,
-        "focus": "Jedi Knight Cal Kestis",
-        "text": "Whenever Jediknightcal uses a Special ability, gain a bonus turn for every other use of Special ability."
-      },
-      {
-        "level": 9,
-        "focus": "Krrsantan",
-        "text": "Whenever Krrsantan loses Taunt, remove 50% Turn Meter from all enemies."
-      },
-      {
-        "level": 9,
-        "focus": "Kyle Katarn",
-        "text": "At start of battle Kyle Katarn gains Jedi Knight till end of battle. Bonuses of Jedi Knight is also applied to Mercenary allies. Whenever an enemy is inflicted with Force Influence, they are also inflicted with Accuracy Down, Blind and Vulnerable for 2 turns. Whenever Force Influence expires on an enemy, inflict them with Doubt for 1 turn. Whenever Kyle Katarn attacks out of turn, reduce his cooldowns by 1."
-      },
-      {
-        "level": 9,
-        "focus": "Smugglerhansolo",
-        "text": "Whenever Smugglerhan Stuns an enemy, Smugglerhan gains 10% Critical Damage (stacking, max 200%) and 5 Speed (stacking, max 50) until the end of the encounter."
-      },
-      {
-        "level": 9,
-        "focus": "Vane",
-        "text": "Whenever Vane gains a stack of profit, gain 20% Max Health (stacking, max 300%) till the end. Whenever a pirate ally uses a special ability, Vane assist dealing 35% bonus True damage based on his Max Health.\\n\\nWhile Vane is taunting, if another pirate ally receives damage, Vane gains 10% Offense based on his Max Health till the end of his turn."
-      },
-      {
-        "level": 9,
-        "focus": "Zaalbar",
-        "text": "Whenever another ally recovers Protection, Zaalbar gains Foresight for 1 turn."
-      }
-    ],
-    "statPool": [
-      {
-        "level": 1,
-        "stat": "Accuracy",
-        "value": ""
-      },
-      {
-        "level": 1,
-        "stat": "Armor Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 1,
-        "stat": "Critical Damage",
-        "value": "25–35%"
-      },
-      {
-        "level": 1,
-        "stat": "Defense",
-        "value": "50–75%"
-      },
-      {
-        "level": 1,
-        "stat": "Health",
-        "value": "10–20"
-      },
-      {
-        "level": 1,
-        "stat": "Offense",
-        "value": "5–10"
-      },
-      {
-        "level": 1,
-        "stat": "Protection",
-        "value": "10–20"
-      },
-      {
-        "level": 1,
-        "stat": "Resistance Penetration",
-        "value": "35–50"
-      },
-      {
-        "level": 2,
-        "stat": "Accuracy",
-        "value": ""
-      },
-      {
-        "level": 2,
-        "stat": "Armor Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 2,
-        "stat": "Critical Damage",
-        "value": "25–35%"
-      },
-      {
-        "level": 2,
-        "stat": "Defense",
-        "value": "50–75%"
-      },
-      {
-        "level": 2,
-        "stat": "Health",
-        "value": "10–20"
-      },
-      {
-        "level": 2,
-        "stat": "Offense",
-        "value": "5–10"
-      },
-      {
-        "level": 2,
-        "stat": "Protection",
-        "value": "10–20"
-      },
-      {
-        "level": 2,
-        "stat": "Resistance Penetration",
-        "value": "35–50"
-      },
-      {
-        "level": 4,
-        "stat": "Armor Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 4,
-        "stat": "Critical Chance",
-        "value": "10–20%"
-      },
-      {
-        "level": 4,
-        "stat": "Critical Damage",
-        "value": "25–35%"
-      },
-      {
-        "level": 4,
-        "stat": "Defense",
-        "value": "50–75%"
-      },
-      {
-        "level": 4,
-        "stat": "Health",
-        "value": "10–20"
-      },
-      {
-        "level": 4,
-        "stat": "Offense",
-        "value": "5–10"
-      },
-      {
-        "level": 4,
-        "stat": "Resistance Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 5,
-        "stat": "Armor Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 5,
-        "stat": "Critical Chance",
-        "value": "10–20%"
-      },
-      {
-        "level": 5,
-        "stat": "Critical Damage",
-        "value": "25–35%"
-      },
-      {
-        "level": 5,
-        "stat": "Defense",
-        "value": "50–75%"
-      },
-      {
-        "level": 5,
-        "stat": "Health",
-        "value": "10–20"
-      },
-      {
-        "level": 5,
-        "stat": "Offense",
-        "value": "5–10"
-      },
-      {
-        "level": 5,
-        "stat": "Resistance Penetration",
-        "value": "50–70"
-      },
-      {
-        "level": 7,
-        "stat": "Armor Penetration",
-        "value": "70–100"
-      },
-      {
-        "level": 7,
-        "stat": "Critical Chance",
-        "value": "20–30%"
-      },
-      {
-        "level": 7,
-        "stat": "Critical Damage",
-        "value": "35–45%"
-      },
-      {
-        "level": 7,
-        "stat": "Defense",
-        "value": "75–100%"
-      },
-      {
-        "level": 7,
-        "stat": "Health",
-        "value": "20–30"
-      },
-      {
-        "level": 7,
-        "stat": "Offense",
-        "value": "10–20"
-      },
-      {
-        "level": 7,
-        "stat": "Resistance Penetration",
-        "value": "70–100"
-      },
-      {
-        "level": 8,
-        "stat": "Armor Penetration",
-        "value": "70–100"
-      },
-      {
-        "level": 8,
-        "stat": "Critical Chance",
-        "value": "20–30%"
-      },
-      {
-        "level": 8,
-        "stat": "Critical Damage",
-        "value": "35–45%"
-      },
-      {
-        "level": 8,
-        "stat": "Defense",
-        "value": "75–100%"
-      },
-      {
-        "level": 8,
-        "stat": "Health",
-        "value": "20–30"
-      },
-      {
-        "level": 8,
-        "stat": "Offense",
-        "value": "10–20"
-      },
-      {
-        "level": 8,
-        "stat": "Resistance Penetration",
-        "value": "70–100"
       }
     ]
   },
